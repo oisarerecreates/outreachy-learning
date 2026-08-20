@@ -1,2 +1,3 @@
 # outreachy-learning
 my journey learning Git, GitHub, and open source contribution.                             My long term goal is to become an AI content creator                                       ##What i am learning                                                                     - Git and GitHub                                                                          - Open-source collaboration                                                               - Technical writing                                                                       - AI content creation
+## my first branch                                                                         i created my first GitHub branch and am learning how open source collaboration works.
